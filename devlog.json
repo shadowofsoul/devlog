@@ -1,5 +1,28 @@
 [
   {
+    "id": 31,
+    "date": "2026-11-29",
+    "title": "Launched InterviewSpar - Offline voice mock interviewer with on-device speech recognition, AI voice & honest STAR feedback",
+    "content": "InterviewSpar is a private, offline voice mock interviewer for Android that lets job seekers practise interviews out loud in English and Spanish. Users paste a job post (and optionally their CV), pick 3, 5 or 8 questions, and an AI interviewer asks each question aloud; they answer by speaking and get feedback right after every answer: pace in words per minute, long pauses, answer length, filler words and a keyword check of the STAR structure (situation, task, action, result, plus whether a number or percentage backs the result). Questions come from 250 curated questions (125 per language) across 8 role families (software, sales, healthcare, customer service, finance, management, retail and general behavioural), with the family detected from the job post; a follow-up question is asked when an answer is too short or misses a result, any answer can be retried, and session history, progress charts and a notes export track improvement over time. Everything runs natively on the device: Silero VAD detects the end of an answer, Moonshine (EN/ES, ONNX Runtime) transcribes with word timestamps, and Pocket-TTS v2 (ONNX Runtime) speaks with a synthetic, clearly labelled interviewer voice, all in a Voice Loop state machine (listen, transcribe, speak) behind a Vue 3 + Vuetify UI in a WebView that only calls the native bridge. On phones with enough memory an optional Gemma 4 E2B model (LiteRT-LM, joined from two Play Asset Delivery packs with SHA-256 checks) writes questions tailored to the job post and CV plus a written rubric with relevance and structure scores; its feedback is honesty-guarded so weak or off-topic answers get tips instead of invented praise. Without Gemma the app uses the question banks and an automatic checklist that is always labelled as such. Models ship as Play asset packs, nothing is uploaded, and no account is needed.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.interviewspar",
+    "images": [
+      "/devlog/assets-updates/interviewspar1.jpg",
+      "/devlog/assets-updates/interviewspar2.jpg",
+      "/devlog/assets-updates/interviewspar3.jpg",
+      "/devlog/assets-updates/interviewspar4.jpg",
+      "/devlog/assets-updates/interviewspar5.jpg",
+      "/devlog/assets-updates/interviewspar6.jpg",
+      "/devlog/assets-updates/interviewspar7.jpg",
+      "/devlog/assets-updates/interviewspar8.jpg",
+      "/devlog/assets-updates/interviewspar-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 30,
     "date": "2026-11-26",
     "title": "Launched ProductStage - Offline e-commerce photo studio with on-device AI matting, realistic shadows & marketplace staging",
