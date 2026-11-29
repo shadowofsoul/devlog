@@ -1,5 +1,116 @@
 [
   {
+    "id": 36,
+    "date": "2026-11-28",
+    "title": "Launched InkTrial - Tattoo try-on that wraps a design around your own arm or leg, on-device",
+    "content": "InkTrial shows a tattoo design on the user's own photo, at real size, before they decide. Users browse 60 original flash designs by theme (celestial, geometric, floral, nature, symbols; linework, blackwork or colour), or import their own drawing, then pick a photo of an arm, leg, chest or back; the app finds the skin and the limb on the phone, and the design wraps around the limb and blends into the skin while keeping its texture and shading. The design can be dragged, scaled in centimetres, rotated, rolled around the limb and flipped, with opacity and ink fade controls; an approximate size ruler and a \"show your artist\" sheet with the design size and placement, a compare slider, an optional live camera view, saving, sharing and My looks complete it. Technically, all inference is native: MediaPipe Tasks Pose Landmarker finds the limb axes (forearm, upper arm, calf, thigh, torso), the MediaPipe selfie multiclass segmenter gives a refined skin mask, and Depth Anything V2 Small (int8, ONNX Runtime) gives a depth plane. The limb radius profile is measured on the skin mask, the design is placed on a cylinder mesh or a depth height-field mesh, and a WebGL2 shader renders a linear-light ink blend with aged ink and spread; the design library downloads as a Play asset pack. Vue 3 + Vuetify UI in a WebView that only calls the native bridge, photos (including bare skin) are processed on the device and never uploaded, no account needed, and saved pictures carry a digitally edited tag. A visual preview with sizes approximate to about 15 %, not a substitute for a tattoo artist.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.inktrial",
+    "images": [
+      "/devlog/assets-updates/inktrial1.jpg",
+      "/devlog/assets-updates/inktrial2.jpg",
+      "/devlog/assets-updates/inktrial3.jpg",
+      "/devlog/assets-updates/inktrial4.jpg",
+      "/devlog/assets-updates/inktrial5.jpg",
+      "/devlog/assets-updates/inktrial6.jpg",
+      "/devlog/assets-updates/inktrial-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
+    "id": 35,
+    "date": "2026-11-28",
+    "title": "Launched HairTint - Try hair colors, ombre and highlights on your selfie, all on-device",
+    "content": "HairTint lets users try a new hair color on their own selfie before booking the salon or buying the dye, keeping strands, shine and highlights natural. It offers 48 colors (24 natural shades and 24 fashion colors), 12 two-tone ombre looks and 8 highlight styles, a live camera mode that recolors hair in real time, sliders for strength, vibrancy and strand detail, a brush to fix the hair outline where a spot was missed, a before/after slider, saving to the gallery, a My looks collection to reopen favorite looks, and a before/after picture to share with friends or a stylist. Only the hair changes (no skin smoothing or face edits), and saved pictures carry a digitally edited note. Technically, hair is found natively with MediaPipe Tasks image segmenters (hair segmenter plus the selfie multiclass model to exclude face skin), refined in Java with a guided filter, small-island removal and temporal smoothing for the live view, and a per-face pass with the BlazeFace detector re-segments each head crop to recover hair around every face. A native session keeps the Lab lightness plane, hair statistics, ombre axis and the highlight streak plane (structure tensor and line integral convolution), and a WebGL2 shader only renders the recolor from the planes the native side prepares. Vue 3 + Vuetify UI in a WebView, looks stored in IndexedDB on the device, English and Spanish, no account, and photos, hair masks and camera frames are never uploaded.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.hairtint",
+    "images": [
+      "/devlog/assets-updates/hairtint1.jpg",
+      "/devlog/assets-updates/hairtint2.jpg",
+      "/devlog/assets-updates/hairtint3.jpg",
+      "/devlog/assets-updates/hairtint4.jpg",
+      "/devlog/assets-updates/hairtint5.jpg",
+      "/devlog/assets-updates/hairtint6.jpg",
+      "/devlog/assets-updates/hairtint7.jpg",
+      "/devlog/assets-updates/hairtint8.jpg",
+      "/devlog/assets-updates/hairtint-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
+    "id": 34,
+    "date": "2026-11-27",
+    "title": "Launched KeepBestShot - Find duplicate photos and keep the best shot, privately on-device",
+    "content": "KeepBestShot is a private photo cleaner for Android that groups similar and duplicate photos, picks the best shot of each group and helps the user free up space without losing a moment. A scan runs in the background (also from the notification, optionally only while charging), can be stopped and resumes where it left off, and new groups appear while it runs, so reviewing can start right away: swipe to keep or delete, go group by group, or take a daily Review 20 batch. Similar photos, burst shots, exposure variants and exact duplicates are grouped and the sharpest, best-exposed shot with open eyes and smiles is picked; blurry photos, old screenshots and receipts get their own categories, and a storage estimate shows how much space can be freed. Nothing is deleted without the user: every batch goes through the Android system delete dialog into the Android trash for about 30 days, restorable from the app Trash screen. Technically, a native Java engine indexes MediaStore incrementally into SQLite, embeds each photo with the CLIP ViT-B/32 vision tower on ONNX Runtime (stored as float16), computes a 64-bit dHash and a subject-region sharpness and exposure score, and clusters with union-find rules (time, near-duplicate and duplicate thresholds on cosine similarity and dHash distance); MediaPipe Face Landmarker blendshapes give only eyes-open and smile scores (no face data or identities stored), and ML Kit text recognition classifies receipts among screenshots without saving the text. Scans run in a foreground service and WorkManager; the Vue 3 + Vuetify UI in a WebView only calls the native bridge. Works with full or partial photo access, nothing is uploaded, no account and no cloud.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.keepbestshot",
+    "images": [
+      "/devlog/assets-updates/keepbestshot1.jpg",
+      "/devlog/assets-updates/keepbestshot2.jpg",
+      "/devlog/assets-updates/keepbestshot3.jpg",
+      "/devlog/assets-updates/keepbestshot4.jpg",
+      "/devlog/assets-updates/keepbestshot5.jpg",
+      "/devlog/assets-updates/keepbestshot6.jpg",
+      "/devlog/assets-updates/keepbestshot7.jpg",
+      "/devlog/assets-updates/keepbestshot8.jpg",
+      "/devlog/assets-updates/keepbestshot-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
+    "id": 33,
+    "date": "2026-11-27",
+    "title": "Launched Bill2Each - Scan a receipt and split the bill to the cent, offline",
+    "content": "Bill2Each is a private, offline bill splitter for Android: scan a receipt, tap who had what, and everyone sees exactly what they owe, down to the cent. The document scanner crops and straightens the receipt (up to 3 pages merged into one bill, or a photo from the gallery, or manual entry), and on-device text recognition reads items, quantities, tax, tip, service charges and discounts; a sum check compares the items with the printed subtotal and total so a misread line is spotted before splitting. Items go to one person, a few people or everyone, and it is enough to set the number of people and name only those with their own dishes. Tip can be a percentage, a fixed amount, the printed tip or none, before or after tax; tax is added on top (US / Canada) or included (VAT); service and discounts are split proportionally or applied to one item, and an integer largest-remainder (Hamilton) allocation guarantees the individual amounts always add up to the bill total. The split is shared as text or a summary image, per person, with optional payment links (PayPal.me, Venmo, Mercado Pago and PIX with a BR Code); the app never moves money. Technically, the OCR core uses the Google ML Kit Document Scanner and bundled ML Kit text recognition with EXIF-aware decoding, and a native receipt store keeps bills and scans on the device (deleting a bill removes its photos). On phones with at least 5.5 GB of RAM an optional Gemma 4 E2B model (LiteRT-LM, downloaded as two Play Asset Delivery packs joined with a SHA-256 check) re-reads hard receipts, and its result is used only when it matches the printed total; the app works fully without it. Vue 3 + Vuetify UI in a WebView, app and receipts in English, Spanish and Portuguese, 17 currencies with correct decimals, saved bill history, no account and no cloud sync.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.bill2each",
+    "images": [
+      "/devlog/assets-updates/bill2each1.jpg",
+      "/devlog/assets-updates/bill2each2.jpg",
+      "/devlog/assets-updates/bill2each3.jpg",
+      "/devlog/assets-updates/bill2each4.jpg",
+      "/devlog/assets-updates/bill2each5.jpg",
+      "/devlog/assets-updates/bill2each6.jpg",
+      "/devlog/assets-updates/bill2each7.jpg",
+      "/devlog/assets-updates/bill2each-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
+    "id": 32,
+    "date": "2026-11-27",
+    "title": "Launched BlurForge - Offline face and license plate blur for videos, fully on-device",
+    "content": "BlurForge is an offline video anonymisation tool for Android that blurs faces and vehicle license plates before a video is shared, without uploading anything. Users pick a video (up to 4K), the app detects and tracks every face, including small faces in the distance, and every license plate through the whole clip, and each one appears as its own track on a multi-lane timeline with a live frame preview. Any track can be switched between blur and keep, boxes can be moved, resized, keyframed or drawn by hand over anything the detector missed, and a Keep List (built from a photo or from a detected face) keeps the user and their family unblurred in future videos. Faces and plates each get their own style (Gaussian blur, pixelation or a black box) with 3 strength levels and an optional lower output resolution; a short test clip checks the edits before the full export, and every export has its metadata, including GPS location, removed. Everything runs natively: ONNX Runtime runs BlazeFace (front and back, tiled for small faces), SFace face embeddings for the Keep List and RF-DETR nano for vehicles and plates, with ML Kit text recognition on the device (plate text is never saved or logged). A Java video pipeline decodes frames through FFmpegKit, tracks boxes with an IoU and appearance tracker, checkpoints long jobs in a foreground service (live progress and ETA, pause when the phone is too warm, resume after an interruption) and re-encodes with MediaCodec H.264 / HEVC or OpenH264, segmenting files over 15 minutes. The Vue 3 + Vuetify UI in a WebView only calls the native bridge; the vehicle model ships as a Play asset pack. English and Spanish, no account and no cloud processing.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.blurforge",
+    "images": [
+      "/devlog/assets-updates/blurforge1.jpg",
+      "/devlog/assets-updates/blurforge2.jpg",
+      "/devlog/assets-updates/blurforge3.jpg",
+      "/devlog/assets-updates/blurforge4.jpg",
+      "/devlog/assets-updates/blurforge5.jpg",
+      "/devlog/assets-updates/blurforge6.jpg",
+      "/devlog/assets-updates/blurforge7.jpg",
+      "/devlog/assets-updates/blurforge-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 31,
     "date": "2026-11-29",
     "title": "Launched InterviewSpar - Offline voice mock interviewer with on-device speech recognition, AI voice & honest STAR feedback",
