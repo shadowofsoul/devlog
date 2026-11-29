@@ -1,5 +1,28 @@
 [
   {
+    "id": 37,
+    "date": "2026-11-30",
+    "title": "Launched LiftAngle - Camera rep counter and form coach for home-gym lifters, on-device",
+    "content": "LiftAngle is a rep counter and form coach for home-gym and garage-gym lifters: prop the phone up, press start and lift, and the camera counts reps, measures joint angles and flags reps that fell short, with no wearables, sensors or account. Sets can be filmed live or analysed from an existing video, and only full reps count (half reps, walk-outs and re-racks are ignored). 24 exercises have camera analysis (barbell squat, front squat, deadlift, Romanian deadlift, bench and incline bench, overhead press, row and hip thrust; dumbbell and kettlebell lifts; push-ups, pull-ups, dips, lunges, split squats and calf raises; leg press and cable or machine exercises), each with a setup guide for where to place the phone. Feedback includes a squat depth check on every rep, a joint angle chart for the whole set, a rep table with lowering and lifting times, and short spoken cues in English or Spanish (depth, forward lean, tempo, heels). For barbell lifts it traces the bar path on the saved video and estimates bar speed from the plate. Any exercise can also be logged by hand with reps, weight and a note, and workout summaries, set history with video, per-exercise trends and kg or lb units track progress. Technically, pose tracking runs natively with MediaPipe Tasks Pose Landmarker (full and lite models) on the native live camera stream or offline video frames, the bar tracker uses OpenCV HoughCircles and template matching with One Euro smoothing, spoken cues are pre-rendered clips (Pocket-TTS v2, synthetic voice) played through SoundPool, and FFmpeg builds overlay exports and normalises imported videos. The Vue 3 + Vuetify UI in a WebView counts reps from the landmark numbers, draws overlays and charts, and only calls the native bridge. Videos, landmarks and results stay on the device, with a choice of how many set videos to keep and one-tap deletion; the only permission is the camera. Fitness guidance only, not medical advice.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.liftangle",
+    "images": [
+      "/devlog/assets-updates/liftangle1.jpg",
+      "/devlog/assets-updates/liftangle2.jpg",
+      "/devlog/assets-updates/liftangle3.jpg",
+      "/devlog/assets-updates/liftangle4.jpg",
+      "/devlog/assets-updates/liftangle5.jpg",
+      "/devlog/assets-updates/liftangle6.jpg",
+      "/devlog/assets-updates/liftangle7.jpg",
+      "/devlog/assets-updates/liftangle8.jpg",
+      "/devlog/assets-updates/liftangle-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 36,
     "date": "2026-11-28",
     "title": "Launched InkTrial - Tattoo try-on that wraps a design around your own arm or leg, on-device",
