@@ -66,9 +66,10 @@
                   :key="dayIndex"
                   class="activity-block"
                   :class="['level-' + day.level, { selected: isDateSelected(monthIndex, dayIndex) }]"
-                  :style="{ backgroundColor: day.color || 'transparent' }"
+                  :style="day.style"
+                  :title="day.count > 0 ? day.count + (day.count === 1 ? ' update' : ' updates') : ''"
                   @click="toggleDate(monthIndex, dayIndex)"
-                ></div>
+                ><span v-if="day.count > 1" class="activity-count">{{ day.count }}</span></div>
               </div>
             </div>
           </div>
@@ -368,6 +369,19 @@ const currentYear = computed(() => {
   return Math.max(...Array.from(years))
 })
 
+const ACTIVITY_TAG_COLORS = {
+  apps: '#2196F3',
+  launch: '#4CAF50',
+  code: '#FFC107',
+  update: '#FF9800',
+  content: '#9C27B0',
+  '3d-print': '#00BCD4',
+  design: '#E91E63',
+  'Hardware / Maker': '#009688'
+}
+
+const RAINBOW_GRADIENT = 'linear-gradient(135deg, #e53935 0%, #fb8c00 20%, #fdd835 40%, #43a047 60%, #1e88e5 80%, #8e24aa 100%)'
+
 const yearActivity = computed(() => {
   const year = currentYear.value
   
@@ -384,27 +398,23 @@ const yearActivity = computed(() => {
         return d.getMonth() === month && d.getDate() === day
       })
       
-      const hasLogs = dayLogs.length > 0
-      let color = null
+      const count = dayLogs.length
+      const hasLogs = count > 0
+      let style = { backgroundColor: 'transparent' }
       let level = 0
-      
+
       if (hasLogs) {
-        const primaryTag = dayLogs[0].tags[0]
-        const tagColors = {
-          apps: '#2196F3',
-          launch: '#4CAF50',
-          code: '#FFC107',
-          update: '#FF9800',
-          content: '#9C27B0',
-          '3d-print': '#00BCD4',
-          design: '#E91E63',
-          'Hardware / Maker': '#009688'
+        const primaryTags = new Set(dayLogs.map(log => (log.tags && log.tags[0]) || ''))
+        if (primaryTags.size > 1) {
+          style = { background: RAINBOW_GRADIENT }
+        } else {
+          const [primaryTag] = primaryTags
+          style = { backgroundColor: ACTIVITY_TAG_COLORS[primaryTag] || '#666666' }
         }
-        color = tagColors[primaryTag] || '#666666'
         level = 3
       }
-      
-      days.push({ hasLogs, color, level })
+
+      days.push({ hasLogs, count, style, level })
     }
     activity.push({ days })
   }
@@ -554,6 +564,20 @@ onMounted(async () => {
   border-radius: 2px;
   cursor: pointer;
   transition: transform 0.1s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.activity-count {
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  text-shadow: 0 0 2px rgba(0,0,0,0.9), 0 0 1px rgba(0,0,0,0.9);
+  pointer-events: none;
+  user-select: none;
 }
 
 .activity-block:hover {
