@@ -1,5 +1,28 @@
 [
   {
+    "id": 38,
+    "date": "2026-11-30",
+    "title": "Launched OutlineKid - Turn photos into printable coloring pages and coloring book PDFs, on-device",
+    "content": "OutlineKid turns a photo of a pet, a house, a toy or a person into clean line art ready to color, for parents, teachers and activity-book makers. The subject is cut out of the background automatically, then the user picks a line style (Clean outline, Contour, Anime or Sketch) and tunes detail, line thickness in millimeters, darkness cut-off, gap closing and a contrast boost while the preview shows the lines as they will print. Pages are set up on A4 or Letter with margins, a frame, a title and an optional name line, and exported as a 300 dpi PNG or a PDF printed at 100 percent so a 0.6 mm line prints at 0.6 mm. Coloring books combine up to 12 pages, each from its own photo, with a cover carrying the child's name and a back page with a dedication, exported as one PDF; My pages keeps saved pages and books on the phone. An optional coloring canvas lets a child color on the phone (fill, brush, eraser, undo, palette) behind a parent gate, with no external links and ads suspended. Technically, all inference runs natively on ONNX Runtime: BiRefNet-lite (on phones with enough RAM) or a quantised U-2-Net isolates the subject, and the Informative Drawings line-art generator produces the Contour, Anime and Sketch styles at an input size chosen from the device RAM, while the default Clean outline style runs no model (bilateral smoothing and a Canny edge pass in Java). A pure-Java vector cleanup (ridge lines, thinning, graph tracing, spur pruning, gap closing) renders the lines at the chosen thickness and dpi, and PDFs are written with jsPDF or a native PdfDocument fallback. The cut-out models (about 160 MB) and the frames, covers and fonts download once as Play asset packs; after that the app works offline. Vue 3 + Vuetify UI in a WebView that only calls the native bridge, English and Spanish, no account, and photos, names and pages are never uploaded.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.outlinekid",
+    "images": [
+      "/devlog/assets-updates/outlinekid1.jpg",
+      "/devlog/assets-updates/outlinekid2.jpg",
+      "/devlog/assets-updates/outlinekid3.jpg",
+      "/devlog/assets-updates/outlinekid4.jpg",
+      "/devlog/assets-updates/outlinekid5.jpg",
+      "/devlog/assets-updates/outlinekid6.jpg",
+      "/devlog/assets-updates/outlinekid7.jpg",
+      "/devlog/assets-updates/outlinekid8.jpg",
+      "/devlog/assets-updates/outlinekid-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 37,
     "date": "2026-11-30",
     "title": "Launched LiftAngle - Camera rep counter and form coach for home-gym lifters, on-device",
