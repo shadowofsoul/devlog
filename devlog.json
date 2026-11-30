@@ -1,5 +1,28 @@
 [
   {
+    "id": 39,
+    "date": "2026-11-30",
+    "title": "Launched PageTutor - Offline AI study tutor that answers from your PDFs with page citations",
+    "content": "PageTutor is an offline study tutor for textbooks, manuals and notes. Users import DRM-free PDFs, EPUB books, text files or photos of pages, ask questions in plain words, and get answers that cite their sources: the best matching passages appear first, and tapping a citation opens the page with the passage highlighted. If the document does not contain the answer, PageTutor says so instead of guessing, and past questions and answers are saved per document. The same pages become flashcards with spaced repetition (Leitner boxes), multiple-choice practice quizzes and an Anki (.apkg) export, and short audio summaries are read aloud with a natural English or Spanish voice and can be saved as MP3. Scanned PDFs and photos are read with on-device text recognition, large scans in the background (optionally only while charging), and a built-in reader offers page search. Technically, all inference is native: ML Kit text recognition on PdfRenderer pages, a resumable indexer that chunks the text into SQLite with FTS5 keyword search, EmbeddingGemma vectors through LiteRT-LM, and a hybrid retriever (exact vector scan or HNSW for large libraries, reciprocal rank fusion, and a not-found guard). Answers, cards and summaries come from a tiered on-device LLM: Gemma 4 E2B (LiteRT-LM, two Play Asset Delivery packs joined with a SHA-256 check) on phones with about 6 GB of RAM, Qwen3-0.6B on phones with 3 GB or more, or a basic extractive mode with no download at all; voices are Pocket-TTS on ONNX Runtime. The Vue 3 + Vuetify UI in a WebView renders pages with PDF.js and only calls the native bridge; models are Play asset packs the user chooses to download. English and Spanish, no account, no cloud upload, and it works in airplane mode once the models are on the phone. Answers are AI-generated and always point to the page to check.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.pagetutor",
+    "images": [
+      "/devlog/assets-updates/pagetutor1.jpg",
+      "/devlog/assets-updates/pagetutor2.jpg",
+      "/devlog/assets-updates/pagetutor3.jpg",
+      "/devlog/assets-updates/pagetutor4.jpg",
+      "/devlog/assets-updates/pagetutor5.jpg",
+      "/devlog/assets-updates/pagetutor6.jpg",
+      "/devlog/assets-updates/pagetutor7.jpg",
+      "/devlog/assets-updates/pagetutor8.jpg",
+      "/devlog/assets-updates/pagetutor-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 38,
     "date": "2026-11-30",
     "title": "Launched OutlineKid - Turn photos into printable coloring pages and coloring book PDFs, on-device",
