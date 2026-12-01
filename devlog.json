@@ -1,5 +1,28 @@
 [
   {
+    "id": 41,
+    "date": "2026-12-01",
+    "title": "Launched SnoreTally - Overnight snoring, cough and sleep-talk tracker with private on-device reports",
+    "content": "SnoreTally listens while you sleep and answers in the morning how much you snore and when. The user puts the phone by the bed and taps Start Monitoring; the screen dims to a dark clock, the app learns the background noise of the room and only analyses sounds that stand out, so a fan or air conditioner does not count as snoring. A sound recognition model on the phone tells snoring, coughs and sleep talk apart, and the morning report shows snoring minutes, coughs and sleep talk, a timeline and events-per-hour chart, the loudest events and the longest snoring run, short audio clips of what really happened and an audio digest of the whole night. Nights can be tagged (alcohol, late meal, late caffeine, congestion, back or side sleeping, exercise, overtired), and after 7 nights Insights compares snoring minutes with and without each tag plus a 14-night trend; every night stays in the history and exports as CSV or JSON. It runs all night in a foreground service with a Stop button, auto-stops at the wake-up time or on very low battery, has low, normal or high sensitivity, and warns if another app takes the microphone. Technically, a native Java audio events engine captures 16 kHz mono PCM through AudioRecord, keeps a 30 s ring buffer, tracks the noise floor (10th percentile of the last 60 s) behind an energy gate, and classifies the windows that pass with the YAMNet model (521 AudioSet classes) through MediaPipe Tasks Audio; an event detector with enter and exit thresholds merges windows into events with peak and relative loudness, and FFmpeg encodes the clips (pre-roll included, capped per night) and the digest. The Vue 3 + Vuetify UI in a WebView only calls the native bridge and shows the reports. Clip retention is configurable, sleep-talk clips can be turned off to avoid keeping a partner's voice, audio is never uploaded, and the app is available in English and Spanish. Not a medical device.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.snoretally",
+    "images": [
+      "/devlog/assets-updates/snoretally1.jpg",
+      "/devlog/assets-updates/snoretally2.jpg",
+      "/devlog/assets-updates/snoretally3.jpg",
+      "/devlog/assets-updates/snoretally4.jpg",
+      "/devlog/assets-updates/snoretally5.jpg",
+      "/devlog/assets-updates/snoretally6.jpg",
+      "/devlog/assets-updates/snoretally7.jpg",
+      "/devlog/assets-updates/snoretally8.jpg",
+      "/devlog/assets-updates/snoretally-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 40,
     "date": "2026-12-01",
     "title": "Launched Polyglot Tavern - Speak English or Spanish aloud with AI characters in real-life scenes, offline",
