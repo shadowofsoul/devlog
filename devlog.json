@@ -1,5 +1,28 @@
 [
   {
+    "id": 40,
+    "date": "2026-12-01",
+    "title": "Launched Polyglot Tavern - Speak English or Spanish aloud with AI characters in real-life scenes, offline",
+    "content": "Polyglot Tavern is a roleplay speaking trainer for English and Spanish: the learner steps into a short real-life scene and talks out loud to an AI character who answers with a natural voice. There are 18 scenes per language from A1 to B2 (a café, hotel check-in, the pharmacy, a grumpy waiter, customs, lost luggage, haggling at a flea market, an internet support call and more), each with clear goals such as ordering a coffee or asking for the bill. The character speaks first, the learner answers in their own words with the next goal and an example sentence always on screen, Rescue offers a simple phrase when stuck, and goals tick off from what the learner actually says, not from multiple choice. After a scene the review shows missed goals and, with the smarter characters, suggestions to improve the sentences; phrase review brings hard phrases back with spaced repetition (say the phrase, the app checks it understood), and progress tracks scenes, goals and a streak. Technically, everything runs on the phone in a native Voice Loop engine (listen, transcribe, reply, speak): Silero VAD detects the end of each answer, Moonshine (EN/ES) transcribes it, and Pocket-TTS speaks the character lines with a synthetic voice. A phrase matcher (exact, relaxed and fuzzy patterns) checks goals, and the character reply comes from a tiered on-device LLM: Gemma 4 E2B through LiteRT-LM (an optional 2.6 GB download on Wi-Fi) for free answers, a goal judge and guarded corrections, Qwen3 as a light option for phones with less memory, or scripted characters, with a reply validator that rejects echoes and repeated lines. Speech and model files ship as Play asset packs (about 815 MB per language, downloaded once). Vue 3 + Vuetify UI in a WebView that only calls the native bridge, English and Spanish app language, the voice is never recorded or stored, only conversation text is kept for 30 days, nothing is uploaded, and the app works offline after the download.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.polyglottavern",
+    "images": [
+      "/devlog/assets-updates/polyglottavern1.jpg",
+      "/devlog/assets-updates/polyglottavern2.jpg",
+      "/devlog/assets-updates/polyglottavern3.jpg",
+      "/devlog/assets-updates/polyglottavern4.jpg",
+      "/devlog/assets-updates/polyglottavern5.jpg",
+      "/devlog/assets-updates/polyglottavern6.jpg",
+      "/devlog/assets-updates/polyglottavern7.jpg",
+      "/devlog/assets-updates/polyglottavern8.jpg",
+      "/devlog/assets-updates/polyglottavern-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 39,
     "date": "2026-11-30",
     "title": "Launched PageTutor - Offline AI study tutor that answers from your PDFs with page citations",
