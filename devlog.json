@@ -1,5 +1,28 @@
 [
   {
+    "id": 47,
+    "date": "2026-12-10",
+    "title": "Launched WhoSaidNotes - Offline meeting recorder with transcripts that show who said what, plus summaries",
+    "content": "WhoSaidNotes is an offline meeting recorder that turns meetings, interviews and lectures into transcripts that show who said what. The user taps Record (recording keeps going with the screen off) or imports an existing audio or video file, then processes it on the phone: the app finds the speech, separates the speakers and writes a timestamped transcript. Speakers can be renamed, merged or reassigned, the expected speaker count can be set or detected automatically, and lecture mode records one speaker with bookmarks. Each recording gets a summary with key decisions and action items. Transcripts can be searched by word or speaker, played back line by line at 0.75x to 2x, edited by hand, clipped, and exported to Word (DOCX), Markdown, plain text and SRT/VTT subtitles. Basic English and Spanish transcription is built in; optional downloads add Multilingual (36 languages with automatic language detection), Advanced accuracy for 25 European languages, Voice Cleanup noise reduction and AI summaries, and when a job needs a missing model the app offers to download it from the same screen. Long recordings are processed in a background queue where jobs can be stopped, resumed or cancelled. No account, no cloud and no upload: audio and transcripts stay encrypted on the device, in English and Spanish. Technically, it is an Android WebView hybrid (Vue 3 + Vuetify 3 + vue-i18n) with a native Java host and all inference in native code. Speech recognition runs Moonshine (English/Spanish) on ONNX Runtime 1.24.3, with optional Whisper Base and Parakeet TDT 0.6B v3 int8 packs; voice activity detection and speaker diarization use sherpa-onnx (Silero VAD, pyannote segmentation 3.0 int8 and 3D-Speaker embeddings), and the optional MossFormer2 speech-enhancement pack cleans audio first. Summaries run Qwen3-0.6B or Gemma 4 E2B through LiteRT-LM, chosen by device RAM, with a rule-based TF-IDF fallback. Models ship as Play Asset Delivery packs (install-time core, on-demand extras) mirrored on Hugging Face. Transcripts are stored in SQLCipher with an Android Keystore AES-256-GCM wrapped key, recording runs in a microphone foreground service and processing in a dataSync foreground service with checkpoints, and DOCX export uses the docx library.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.whosaidnotes",
+    "images": [
+      "/devlog/assets-updates/whosaidnotes1.jpg",
+      "/devlog/assets-updates/whosaidnotes2.jpg",
+      "/devlog/assets-updates/whosaidnotes3.jpg",
+      "/devlog/assets-updates/whosaidnotes4.jpg",
+      "/devlog/assets-updates/whosaidnotes5.jpg",
+      "/devlog/assets-updates/whosaidnotes6.jpg",
+      "/devlog/assets-updates/whosaidnotes7.jpg",
+      "/devlog/assets-updates/whosaidnotes8.jpg",
+      "/devlog/assets-updates/whosaidnotes-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 46,
     "date": "2026-12-09",
     "title": "Launched CenterGauge - Check trading card centering from a photo before you pay to grade it",
