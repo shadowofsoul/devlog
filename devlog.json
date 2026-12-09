@@ -1,5 +1,28 @@
 [
   {
+    "id": 45,
+    "date": "2026-12-09",
+    "title": "Launched RiffSlow - Slow down songs, loop riffs, split stems and play along with an on-device note highway",
+    "content": "RiffSlow is a practice studio for guitarists, bassists, keyboard players, drummers and singers who learn songs by ear. The user imports a local audio or video file (up to 20 minutes) and RiffSlow finds the tempo, beat grid, bars, key and chord timeline, each with a confidence level. Songs play from 25% to 150% speed with the pitch kept natural, can be transposed by up to 12 semitones, and A/B loops snap to bars and are saved per song, with count-in, metronome and a speed trainer that ramps the tempo up on every pass. A play-along note highway scrolls toward a hit line: guitar shows the chord shape with the fret for each string and the strum count, bass shows the root on the right string and fret, keys light the chord notes on a keyboard, and drums get kick, snare, hi-hat and crash lanes with the hits per bar, plus Play now / Next boxes and a countdown. Any song can be split into drums, bass, vocals and other stems, each with mute, solo and volume, and exported as stems or a backing track. Up to 20 seconds of a mix or a stem can be transcribed into notes, shown as a zoomable piano roll with guitar or bass tab suggestions, and exported as ASCII TAB, MusicXML, MIDI or PNG. Everything runs offline on the phone, in English and Spanish. Technically, import is native FFmpeg (LGPL) decoding to a 44.1 kHz mix and a 22.05 kHz analysis track; stem separation is HTDemucs 4-stem on ONNX Runtime in native Java, delivered as an on-demand Play asset pack with per-chunk resume; note transcription is Spotify Basic Pitch on ONNX Runtime with native note creation. Playback uses the Signalsmith Stretch WASM time-stretcher in an AudioWorklet with one stretcher per stem and a mixer worklet for gain, mute and solo. A Web Worker runs the analysis: spectral-flux onsets, autocorrelation tempo, dynamic-programming beat tracking, Krumhansl-Schmuckler key detection and Viterbi-smoothed chord templates biased by the bass stem, while drum lanes come from band-limited spectral flux on the separated drum stem.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.riffslow",
+    "images": [
+      "/devlog/assets-updates/riffslow1.jpg",
+      "/devlog/assets-updates/riffslow2.jpg",
+      "/devlog/assets-updates/riffslow3.jpg",
+      "/devlog/assets-updates/riffslow4.jpg",
+      "/devlog/assets-updates/riffslow5.jpg",
+      "/devlog/assets-updates/riffslow6.jpg",
+      "/devlog/assets-updates/riffslow7.jpg",
+      "/devlog/assets-updates/riffslow8.jpg",
+      "/devlog/assets-updates/riffslow-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 44,
     "date": "2026-12-09",
     "title": "Launched LineSpar - Offline scene partner that reads your cues with AI voices and follows your lines on-device",
