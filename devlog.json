@@ -1,5 +1,28 @@
 [
   {
+    "id": 42,
+    "date": "2026-12-09",
+    "title": "Launched WPMeter - Speaking pace coach with live words per minute, filler words, pitch and loudness on-device",
+    "content": "WPMeter helps presenters, teachers and sales speakers rehearse a talk and see how they sound. The user puts the phone on the desk or lectern, picks a target pace band (presentation, teaching, sales or custom) and taps Start: a live gauge shows words per minute and whether the pace is inside the band, together with articulation rate and word count, a live pitch trace, a relative loudness bar, the filler words it catches (hard fillers like um and uh, plus optional soft fillers like you know or basically) and the running transcript; optional haptic nudges buzz when the pace runs too fast or too slow. After Stop, a report shows overall pace, time in band, pauses, pitch median and range, loudness statistics, a 5-second timeline of pace, loudness and pitch, every filler with its time and the full transcript, exportable as CSV. A history screen follows pace and filler trends across sessions, and any audio or video recording on the phone can be analyzed the same way. English and Spanish are supported, with editable filler lists per language (Spanish sessions measure fillers, pitch and loudness without WPM). Technically, a native Java engine captures 16 kHz mono PCM through AudioRecord, gates speech with Silero VAD and runs English live recognition with a sherpa-onnx streaming Zipformer model; Spanish and an optional higher-accuracy English second pass use offline speech models on ONNX Runtime with DTW word alignment, delivered as an on-demand Play Asset Delivery pack. A causal pYIN tracker measures pitch, a dBFS meter measures loudness relative to the phone microphone, and a pace analyzer computes the 15 s live WPM, articulation rate, fillers and the haptic nudge state; FFmpeg decodes imported recordings. The Vue 3 + Vuetify UI in a WebView only calls the native bridge and shows the results. Audio is processed on the device and never saved or uploaded, reports stay on the phone, and the app is available in English and Spanish. A rehearsal aid, not a medical or speech-therapy tool.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.wpmeter",
+    "images": [
+      "/devlog/assets-updates/wpmeter1.jpg",
+      "/devlog/assets-updates/wpmeter2.jpg",
+      "/devlog/assets-updates/wpmeter3.jpg",
+      "/devlog/assets-updates/wpmeter4.jpg",
+      "/devlog/assets-updates/wpmeter5.jpg",
+      "/devlog/assets-updates/wpmeter6.jpg",
+      "/devlog/assets-updates/wpmeter7.jpg",
+      "/devlog/assets-updates/wpmeter8.jpg",
+      "/devlog/assets-updates/wpmeter-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 41,
     "date": "2026-12-01",
     "title": "Launched SnoreTally - Overnight snoring, cough and sleep-talk tracker with private on-device reports",
