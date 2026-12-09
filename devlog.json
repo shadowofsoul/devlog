@@ -1,5 +1,28 @@
 [
   {
+    "id": 43,
+    "date": "2026-12-09",
+    "title": "Launched FocusRaid - Phone-down focus timer where staying off your phone beats weekly bosses",
+    "content": "FocusRaid turns a focus session into a boss fight. The user taps Start raid and puts the phone face-down on the desk: while it stays down the boss takes damage, and picking it up or switching to a distracting app heals the boss, until the timer runs out and the raid is won with up to three stars. Each week brings a five-tier boss ladder (15, 25, 35, 45 and 60 minutes) where beating one tier unlocks the next, and every raid has a short shareable code (FR-XXXX-XXXX) so friends, classmates or a team can fight the exact same boss without an account. Practice raids run from 10 to 120 minutes with optional affixes (Regen, Armor, Swift, Sleepy, Vampire) and an option to count a flat phone with the screen off as focused. Fair rules include a short grace window for bumps, limited free peeks, and an allow-list for work apps such as music, notes or a calculator. Five looping offline soundscapes (brown noise, pink noise, rain, forest and café) can play during a raid, and a stats screen tracks streaks, total focus minutes and raid history, with a shareable result card image. Technically, a native Java foreground service drives a pure-Java RaidEngine (no android.* imports, unit-tested on the JVM) that is the single source of truth for damage, healing, grace, free peeks, affixes and star rating; a PostureDetector reads the accelerometer to detect face-down posture, and an optional ForegroundAppMonitor uses UsageStatsManager to notice distracting apps. The Vue 3 + Vuetify UI in a WebView only calls the native bridge and shows results; bosses, affixes and the weekly ladder are generated deterministically from the ISO week with a seeded mulberry32 PRNG, raid codes pack a 25-bit payload with a CRC-15 checksum in Crockford base32, and result cards are drawn with Canvas 2D. No ML models, no camera and no microphone: posture comes from the motion sensor only, everything runs offline on the phone with no sign-up, and the app is available in English and Spanish.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.focusraid",
+    "images": [
+      "/devlog/assets-updates/focusraid1.jpg",
+      "/devlog/assets-updates/focusraid2.jpg",
+      "/devlog/assets-updates/focusraid3.jpg",
+      "/devlog/assets-updates/focusraid4.jpg",
+      "/devlog/assets-updates/focusraid5.jpg",
+      "/devlog/assets-updates/focusraid6.jpg",
+      "/devlog/assets-updates/focusraid7.jpg",
+      "/devlog/assets-updates/focusraid8.jpg",
+      "/devlog/assets-updates/focusraid-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 42,
     "date": "2026-12-09",
     "title": "Launched WPMeter - Speaking pace coach with live words per minute, filler words, pitch and loudness on-device",
