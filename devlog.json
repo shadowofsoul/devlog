@@ -1,5 +1,27 @@
 [
   {
+    "id": 44,
+    "date": "2026-12-09",
+    "title": "Launched LineSpar - Offline scene partner that reads your cues with AI voices and follows your lines on-device",
+    "content": "LineSpar is an offline scene partner for actors, drama students and anyone who has to learn a script. The user imports a script (Fountain, plain text, a screenplay PDF or pasted text; a built-in example shows the layout that imports most accurately), picks a role, and every other character gets its own AI reader voice. In rehearsal the reader speaks the cue, the user answers from memory, and LineSpar follows the spoken line word by word with live highlighting, moving on as soon as the line is finished. Four modes match the stage of memorization: read-along, cue-only, first-letter hints and a speech mode for monologues with no reader; when the user goes blank, timed prompts show hints, then the first words, then the whole line. After each scene a report rates every line as word perfect, close or missed, and problem lines can be drilled on their own. A self-tape mode records audition video with the reader giving the cues, and public-domain scenes from Hamlet and La vida es sueño are included to try right away. English and Spanish are supported for the interface and for rehearsal: Spanish scripts are detected on import and get Spanish reader voices automatically, and the app warns when the Spanish voice pack is not installed yet. Technically, a native Java engine captures the microphone, gates speech with Silero VAD and follows English lines with a sherpa-onnx streaming Zipformer recognizer, while Spanish uses Moonshine on ONNX Runtime; reader voices are Pocket-TTS ONNX models delivered through Play Asset Delivery packs (English fast-follow, Spanish on demand). An optional on-device LLM (Gemma 4 E2B or Qwen3 0.6B on LiteRT-LM) tidies up messy PDFs, CameraX and FFmpeg record and mux the self-tapes, and the Vue 3 + Vuetify UI in a WebView only calls the native bridge. Scripts, recordings and progress stay on the phone, with no account and no upload. Reader voices are AI-generated; LineSpar is a rehearsal and memorization tool, not speech therapy.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.linespar",
+    "images": [
+      "/devlog/assets-updates/linespar1.jpg",
+      "/devlog/assets-updates/linespar2.jpg",
+      "/devlog/assets-updates/linespar3.jpg",
+      "/devlog/assets-updates/linespar4.jpg",
+      "/devlog/assets-updates/linespar5.jpg",
+      "/devlog/assets-updates/linespar6.jpg",
+      "/devlog/assets-updates/linespar7.jpg",
+      "/devlog/assets-updates/linespar-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 43,
     "date": "2026-12-09",
     "title": "Launched FocusRaid - Phone-down focus timer where staying off your phone beats weekly bosses",
