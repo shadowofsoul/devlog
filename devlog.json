@@ -1,5 +1,28 @@
 [
   {
+    "id": 46,
+    "date": "2026-12-09",
+    "title": "Launched CenterGauge - Check trading card centering from a photo before you pay to grade it",
+    "content": "CenterGauge is a centering pre-check for trading card collectors. The user photographs the front and back of a card (or imports a photo from the gallery) and the app finds the four card corners, corrects tilt and perspective, and measures all four borders to give exact left/right and top/bottom ratios such as 55/45 or 60/40, with a pass/fail against an adjustable top-grade benchmark and tolerance. Any corner can be dragged to fine-tune, border lines can be nudged with a 4x loupe, and borderless or full-art cards switch to manual guide lines. A raking-light surface scan highlights possible scratches and dents for the user's own inspection. Standard (63.5 x 88.9 mm), small TCG (59 x 86 mm) and custom card sizes are supported. Results go into a local card collection with ratios, photos and surface notes that can be exported or shared as CSV. It is a pre-check, not a grade, and is not affiliated with any grading company. Everything runs offline on the phone, photos stay on the device with GPS metadata stripped, in English and Spanish. Technically, it is an Android WebView hybrid (Vue 3 + Vuetify) with a native Java host: CameraX capture with a flat level bubble, card guide and Camera2 intrinsics. Card detection is a deterministic pure-JS pipeline in a Web Worker (Gaussian blur, Sobel with non-maximum suppression and hysteresis, outer boundary trace, convex quadrilateral filtering by card aspect, sub-pixel gradient-parabola edge refinement at full resolution). A Hartley-normalized DLT homography rectifies the card to 12 px/mm, then 40 scan lines per side find each border with D65 CIE Lab delta-E edge detection and an irregular-border reliability check. The surface scan uses a linear luminance residual, MAD scaling, morphological opening and union-find connected components. Ads are AdMob with Google UMP consent.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.centergauge",
+    "images": [
+      "/devlog/assets-updates/centergauge1.jpg",
+      "/devlog/assets-updates/centergauge2.jpg",
+      "/devlog/assets-updates/centergauge3.jpg",
+      "/devlog/assets-updates/centergauge4.jpg",
+      "/devlog/assets-updates/centergauge5.jpg",
+      "/devlog/assets-updates/centergauge6.jpg",
+      "/devlog/assets-updates/centergauge7.jpg",
+      "/devlog/assets-updates/centergauge8.jpg",
+      "/devlog/assets-updates/centergauge-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 45,
     "date": "2026-12-09",
     "title": "Launched RiffSlow - Slow down songs, loop riffs, split stems and play along with an on-device note highway",
