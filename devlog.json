@@ -1,5 +1,28 @@
 [
   {
+    "id": 49,
+    "date": "2026-12-13",
+    "title": "Launched NailMap - Plan a gallery wall from one photo and get the exact spot for every nail",
+    "content": "NailMap turns one photo of a wall into a to-scale plan for hanging a gallery wall and tells the user exactly where each nail goes. The user tapes a sheet of A4 or US Letter paper to the wall, takes one photo (or picks one from the gallery), checks that the four sheet corners are marked, and enters how high the sheet is above the floor and the wall size; the sheet's known size measures the wall and corrects the camera angle. Frames are added at their real outer size in centimetres or inches, can show the user's own pictures, and are arranged freely or all at once as a grid, salon wall or staircase, with snapping, a 57 in / 145 cm gallery center line, a furniture guide, overlap and off-wall warnings, and hook settings (distance from the frame top, one or two hooks). View on Wall draws the frames on the wall photo at their real size and position, in black, white, oak or gold, with or without a mat; a sofa, lamp or plant can be kept in front of the frames by tapping it for an on-device AI cut-out or drawing around it with a finger, and a new photo can be scaled with an on-screen ruler. The result is a nail table with each nail's height from the floor, distance from the reference point and an estimated error, plus full-size 1:1 printable templates in A4 or Letter split across pages with alignment crosses and a 100 mm scale bar, to print, save as PDF or share, and an image export of the layout. A step-by-step How It Works guide explains every step, walls are saved for later changes, and the app is in English and Spanish. Photos stay on the device, location data is removed and no account is needed. Technically, the app is an Android WebView shell (min SDK 26, target SDK 36) with a Vue 3 / Vuetify 3 frontend and a web twin built from the same code. A shared planar reference engine detects the sheet with a pure-JS edge/contour quad detector in a Web Worker, solves a homography from the sheet corners with a reprojection RMS gate, estimates the wall pose from the homography, camera intrinsics and the gravity sensor, and supports a second sheet for wide walls. Capture uses CameraX with a level guide and Camera2 intrinsics, and the 1:1 templates are generated with jsPDF. Object cut-outs run natively with SAM 2.1 tiny on ONNX Runtime, delivered as an on-demand Play asset pack; the web twin uses the finger lasso, with no inference in the web layer.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.nailmap",
+    "images": [
+      "/devlog/assets-updates/nailmap1.jpg",
+      "/devlog/assets-updates/nailmap2.jpg",
+      "/devlog/assets-updates/nailmap3.jpg",
+      "/devlog/assets-updates/nailmap4.jpg",
+      "/devlog/assets-updates/nailmap5.jpg",
+      "/devlog/assets-updates/nailmap6.jpg",
+      "/devlog/assets-updates/nailmap7.jpg",
+      "/devlog/assets-updates/nailmap8.jpg",
+      "/devlog/assets-updates/nailmap-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 48,
     "date": "2026-12-13",
     "title": "Launched Still2LUT - Copy the colour look of any photo onto your photos and videos and export it as a 3D LUT",
