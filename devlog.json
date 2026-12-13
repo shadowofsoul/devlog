@@ -1,5 +1,26 @@
 [
   {
+    "id": 48,
+    "date": "2026-12-13",
+    "title": "Launched Still2LUT - Copy the colour look of any photo onto your photos and videos and export it as a 3D LUT",
+    "content": "Still2LUT copies the colour look of any photo onto your own photos and videos and turns it into a 3D LUT for your favourite photo and video editor. The user picks a target photo or video clip and either a reference still with the mood they want or one of six quick palettes (Warm Amber, Cool Slate, Teal & Copper, Soft Pastel, Deep Contrast, Crisp Monochrome). Still2LUT reads the reference palette and transfers it with Optimal Transport for a faithful match or Mean / Std for a softer classic transfer, with a strength control, skin protection that keeps faces natural, tone curves for shadows, midtones and highlights, and split toning. A Create by hand mode detects the main colours of the photo: tap one, pick the colour it should become, and similar tones follow it, with a colour range control and live preview. Results are checked with a before/after slider, a live video preview and scopes (histogram, waveform, vectorscope). Exports: a standard .cube 3D LUT (33 or 17 points, Rec.709 / sRGB), the graded photo, a before/after comparison image, and the graded video in 720p or 1080p; existing .cube files can be imported and applied, and up to 50 looks can be saved and reused. Everything runs on the phone with no account and no upload, in English and Spanish. Technically, the app is an Android WebView shell (min SDK 26, target SDK 36) with a Vue 3 / Vuetify 3 frontend. The LUT solver runs in a Web Worker in CIELAB: an iterative Optimal Transport or Mean / Std fit with Gaussian lattice regularisation, a black guard, skin-tone protection, curves and split grading, plus k-means palettes for the reference and the hand-made mode. The preview is a WebGL2 RGBA16F 3D-texture renderer with tetrahedral lookup (the same interpolation as FFmpeg lut3d) and a canvas fallback. Skin detection uses native MediaPipe Tasks multiclass selfie segmentation (body and face skin) on device, and video frames and the final video export run natively with FFmpegKit (LGPL).",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.still2lut",
+    "images": [
+      "/devlog/assets-updates/still2lut1.jpg",
+      "/devlog/assets-updates/still2lut2.jpg",
+      "/devlog/assets-updates/still2lut3.jpg",
+      "/devlog/assets-updates/still2lut4.jpg",
+      "/devlog/assets-updates/still2lut5.jpg",
+      "/devlog/assets-updates/still2lut6.jpg",
+      "/devlog/assets-updates/still2lut-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 47,
     "date": "2026-12-10",
     "title": "Launched WhoSaidNotes - Offline meeting recorder with transcripts that show who said what, plus summaries",
