@@ -1,5 +1,27 @@
 [
   {
+    "id": 50,
+    "date": "2026-12-14",
+    "title": "Launched Thumb2Click - Thumbnail maker with automatic cutout, bold titles behind you and depth blur",
+    "content": "Thumb2Click turns any photo into a scroll-stopping video thumbnail or cover in a few taps. The user picks a photo and a short title (typed from scratch, or chosen from Title Ideas, which turns a video topic into short, punchy titles in English or Spanish), and the app cuts the person out automatically, puts the bold 1-3 word title behind their head for the popular depth effect (or in front), blurs the background by real depth and adds a rim light (cyan, magenta, warm white) and an outer glow. Tap-to-Cut cuts out any object instead of a person (a product, a pet, a car, food), and Improve Edges fills holes and smooths the mask. A Frame tab offers 16:9, 4:3, 3:2, 5:4 and 1:1 in horizontal or vertical (9:16 for Shorts, Reels, TikTok and Stories, 4:5 and 1:1 for feed posts, 2:3 for pins), with zoom and pan by drag or pinch and a soft blurred fill when zoomed out. A Readability Check shows the thumbnail at real feed sizes and checks text contrast, text size, background clutter, subject size and the corner safe zone, with one-tap fixes; it measures legibility only and never predicts views. Exports are a JPEG kept under 2 MB (best quality chosen automatically) or a lossless PNG at a 1280 px long edge, saved to the gallery or shared, and a Saved Projects library with autosave lets the user reopen and tweak any thumbnail. Everything runs on the phone: no upload, no account, no face identification, offline after install, in English and Spanish. Technically, the app is an Android WebView shell (min SDK 26, target SDK 36) around a Vue 3 + Vuetify 3 + Vue I18n studio built with Vite, with all inference native through ONNX Runtime: MODNet (Apache-2.0) portrait matting refined by a guided filter, Depth-Anything-V2-Small relative depth for the background blur with a flat-depth fallback and edge-band halo protection, and SAM 2.1 Tiny tap-to-cut segmentation delivered as an on-demand Play Asset Pack. Typography uses bundled OpenSans (SIL OFL 1.1) with auto-fit and a 7% outside stroke, title ideas come from a rule-based EN/ES generator, and the readability check is a deterministic 5-rule analysis on box-downscaled previews (360x202, 168x94, 120x68), so nothing is downloaded at runtime and no photo leaves the device.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.thumb2click",
+    "images": [
+      "/devlog/assets-updates/thumb2click1.jpg",
+      "/devlog/assets-updates/thumb2click2.jpg",
+      "/devlog/assets-updates/thumb2click3.jpg",
+      "/devlog/assets-updates/thumb2click4.jpg",
+      "/devlog/assets-updates/thumb2click5.jpg",
+      "/devlog/assets-updates/thumb2click6.jpg",
+      "/devlog/assets-updates/thumb2click7.jpg",
+      "/devlog/assets-updates/thumb2click-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 49,
     "date": "2026-12-13",
     "title": "Launched NailMap - Plan a gallery wall from one photo and get the exact spot for every nail",
