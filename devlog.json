@@ -1,5 +1,26 @@
 [
   {
+    "id": 51,
+    "date": "2026-12-14",
+    "title": "Launched SpeakerCrop - Turn wide conversations into vertical clips that follow whoever is talking",
+    "content": "SpeakerCrop turns a wide video of a podcast, interview or panel into a vertical clip where a virtual camera follows whoever is talking, ready for short-form feeds. The user picks a video, chooses 9:16 vertical, 4:5 portrait or 1:1 square, and the app listens for speech and watches which mouth is moving, then pans smoothly or cuts to the active speaker, and can stack two people in a split screen when both talk. Because no detector catches everything (off-screen voices, laughter, fast crosstalk), every segment of the timeline can be fixed in seconds: pick the right speaker or show everyone, switch the segment to Manual and drag the frame exactly where it belongs, mix speaker picks and manual crops per segment, toggle split screen for a single segment, and use Check next to jump to the parts that need a look. A built-in interactive tutorial walks through a real edit on a bundled public-domain NASA interview clip, from import to export. Exports offer far, normal or close framing, 720p, 1080p or automatic resolution, a 3-second preview, keep or mute audio, save to gallery, share or open in a player, and Saved Projects let the user come back and export again. Long videos are analysed and exported in a foreground service with progress in the notification, interrupted jobs resume where they stopped, and videos without audio fall back to visible mouth movement. Everything runs on the phone: videos are never uploaded, no faceprints or voiceprints are stored (only face positions and a mouth-motion score), GPS and device metadata are stripped from every export, in English and Spanish. Technically, the app is an Android WebView shell (min SDK 26, target SDK 36) around a Vue 3 + Vuetify 3 + Vue I18n UI built with Vite, with all analysis native: Silero VAD v5 on ONNX Runtime over a 16 kHz mono track for voice activity, MediaPipe Face Landmarker (tasks-vision 0.10.32) for face boxes and a mouth-opening measure (mouth aspect ratio plus jawOpen), and a native planner that builds speaker tracks, segments and a critically smoothed crop path. Export is a single-pass H.264 encode through FFmpeg (LGPL build, h264_mediacodec with libopenh264 fallback) driven by a per-frame crop command stream, with container metadata removed.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.speakercrop",
+    "images": [
+      "/devlog/assets-updates/speakercrop1.jpg",
+      "/devlog/assets-updates/speakercrop2.jpg",
+      "/devlog/assets-updates/speakercrop3.jpg",
+      "/devlog/assets-updates/speakercrop4.jpg",
+      "/devlog/assets-updates/speakercrop5.jpg",
+      "/devlog/assets-updates/speakercrop6.jpg",
+      "/devlog/assets-updates/speakercrop-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 50,
     "date": "2026-12-14",
     "title": "Launched Thumb2Click - Thumbnail maker with automatic cutout, bold titles behind you and depth blur",
