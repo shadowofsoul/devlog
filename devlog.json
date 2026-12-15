@@ -1,5 +1,28 @@
 [
   {
+    "id": 52,
+    "date": "2026-12-15",
+    "title": "Launched LensClean - Erase people, objects and mirror spots from photos with private, on-device AI",
+    "content": "LensClean removes what you do not want in a photo: people in the background, cables, trash, stains, dust and spots on a mirror, with all AI running on the phone so photos never leave the device. The user picks a photo, taps the object to erase and Smart Cut-out selects it (tap again to add or remove parts, with three mask candidates to choose from), then taps Remove and Smart Fill rebuilds the background, with a before/after compare before saving to the gallery. Selections can also be made or refined with a brush and eraser, a lasso that removes everything inside, and a line tool for wires and scratches, and the area to be removed is always shown in red. A Spot Cleaner finds dust on the lens, specks on scans and water or toothpaste spots on mirrors and windows: choose dark, bright or both, set Low, Medium or High sensitivity (each level keeps the spots of the lower one and adds fainter ones), check the marks and remove them; it skips soft shapes such as clouds and blurry background and ignores the photo edges. Every selection and removal can be undone and redone, a step-by-step progress panel shows what the AI is doing with percentage and elapsed time, and a batch queue processes several photos one after another. Edits are made on the full-resolution photo up to 8192 px on the long edge, export is JPEG or PNG with quality and size controls, the original EXIF can be kept, and nothing (no watermark, no hidden tags) is added to saved photos. It works offline after a one-time ~180 MB AI pack download, has light and dark themes, and is available in English and Spanish. Technically, the app is an Android WebView shell (min SDK 26, target SDK 36) around a Vue 3 + Vuetify 3 + Vue Router + Vue I18n UI, with no ML in the web layer: SAM 2.1 Hiera Tiny (image encoder plus multi-point decoder with embedding cache) and LaMa inpainting both run natively on ONNX Runtime, shipped in a fast-follow Play Asset Delivery pack. A native mask rasterizer merges SAM masks, strokes, lines and lassos into a full-resolution mask with despeckle, hole fill, grow and feather, and the inpaint engine clusters masked regions into 512x512 reflect-padded windows (downscaling large objects and splitting very large ones into overlapping tiles) before pasting the results back into the full-size image. The spot cleaner is a pure-Java detector using black/white morphological top-hats on a luminance copy, and the screen is kept on while processing runs.",
+    "tags": [
+      "apps",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.lensclean",
+    "images": [
+      "/devlog/assets-updates/lensclean1.jpg",
+      "/devlog/assets-updates/lensclean2.jpg",
+      "/devlog/assets-updates/lensclean3.jpg",
+      "/devlog/assets-updates/lensclean4.jpg",
+      "/devlog/assets-updates/lensclean5.jpg",
+      "/devlog/assets-updates/lensclean6.jpg",
+      "/devlog/assets-updates/lensclean7.jpg",
+      "/devlog/assets-updates/lensclean8.jpg",
+      "/devlog/assets-updates/lensclean-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 51,
     "date": "2026-12-14",
     "title": "Launched SpeakerCrop - Turn wide conversations into vertical clips that follow whoever is talking",
