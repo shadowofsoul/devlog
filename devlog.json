@@ -1,5 +1,28 @@
 [
   {
+    "id": 53,
+    "date": "2026-12-18",
+    "title": "Launched RectaFire - Shoot blocks into neon formations and snap perfect rectangles shut",
+    "content": "RectaFire is an original arcade block puzzle shooter for Android. Neon block formations slide down toward the player's ship; the player fires blocks up into the gaps, fills each outline and a finished rectangle snaps shut and bursts into points. The cannon fires in three colours and a block only sticks to a formation of its own colour, so players switch colours while they aim; a missed gap still sticks and makes the rectangle to finish bigger. Back-to-back clears build a chain up to x5, big rectangles pay MEGA bonuses, and a charged POWER shot fires two prism blocks that fit any colour. Special blocks change the rules as the waves go on: ice to crack first, armour to finish twice, chameleons that change colour and linked halves that clear together. After every short wave (30 to 90 seconds) the player drafts 1 of 3 passive perks such as Piercing Shot, Rapid Fire or Hull Shield. Chips earned in runs unlock four ships in the Hangar, each starting runs with its own perk; a Logbook collects the 13 rectangle shapes and tiered bronze-to-crystal badges for chains, scores, daily streaks and the fleet, and a Daily Run gives every player the same seed once a day. One-thumb controls (drag to aim, tap to fire, hold for auto-fire, swipe up for POWER), gamepad support, offline play with no account, and five languages (English, Spanish, German, French and Brazilian Portuguese). Technically it is built in Unity 6 with URP 2D and IL2CPP: the game rules live in a pure C# core with no engine references, covered by EditMode and PlayMode tests, and platform services (saves, ads, leaderboards, haptics) sit behind interfaces so the same code also builds for Windows and Linux. The UI is uGUI built in code, the music rotates between tracks during a run, and the UI art and achievement badges were generated locally with a ComfyUI pipeline (Krea 2 Turbo with BiRefNet cutouts). Ads use Google AdMob with UMP consent: a banner on the menu only and an interstitial only when a run ends, never during play.",
+    "tags": [
+      "games",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.rectafire",
+    "images": [
+      "/devlog/assets-updates/rectafire1.jpg",
+      "/devlog/assets-updates/rectafire2.jpg",
+      "/devlog/assets-updates/rectafire3.jpg",
+      "/devlog/assets-updates/rectafire4.jpg",
+      "/devlog/assets-updates/rectafire5.jpg",
+      "/devlog/assets-updates/rectafire6.jpg",
+      "/devlog/assets-updates/rectafire7.jpg",
+      "/devlog/assets-updates/rectafire8.jpg",
+      "/devlog/assets-updates/rectafire-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 52,
     "date": "2026-12-15",
     "title": "Launched LensClean - Erase people, objects and mirror spots from photos with private, on-device AI",

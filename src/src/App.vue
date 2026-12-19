@@ -355,7 +355,7 @@ const dialogSlide = ref(0)
 const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
 const allTags = computed(() => {
-  const tags = new Set(['apps', 'launch', 'code', 'update', 'content', '3d-print', 'design', 'Hardware / Maker'])
+  const tags = new Set(['apps', 'launch', 'games', 'code', 'update', 'content', '3d-print', 'design', 'Hardware / Maker'])
   logs.value.forEach(log => {
     if (log.tags) log.tags.forEach(t => tags.add(t))
   })
@@ -372,6 +372,7 @@ const currentYear = computed(() => {
 const ACTIVITY_TAG_COLORS = {
   apps: '#2196F3',
   launch: '#4CAF50',
+  games: '#F44336',
   code: '#FFC107',
   update: '#FF9800',
   content: '#9C27B0',
@@ -470,6 +471,7 @@ function getTagColor(tag) {
   const colors = {
     apps: 'blue',
     launch: 'green',
+    games: 'red',
     code: 'amber',
     update: 'orange',
     content: 'purple',
