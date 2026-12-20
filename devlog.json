@@ -1,5 +1,28 @@
 [
   {
+    "id": 54,
+    "date": "2026-12-20",
+    "title": "Launched Domino Chase - Lay a domino trail and outrun the toppling wave",
+    "content": "Domino Chase is an original arcade game for Android about racing a toppling domino chain. The player steers a gloved hand across a toy-room tabletop and it stands a domino up every half step; behind it the chain starts to fall, one musical note per tile, and the falling wave chases the hand. The wave never runs slower than half the length of the chain still standing, so the more dominoes stand, the faster it falls. Running into your own chain knocks the whole thing down, and hitting a toy block or a toy car breaks off the newest tiles, leaving less lead and less room, so placement and timing matter more than raw speed. Every toppled tile plays a note of a pentatonic melody that follows the trail (turning left steps up, turning right steps down), glowing note pegs give GOOD and PERFECT bonuses and pegs toppled together form CHORDS. There are five modes: Tour with 60 levels in 5 themed rooms (ring the bell, thread every peg and grab the golden notes for 3 stars), Endless with escalating hazards and a 1-of-3 perk draft, a Daily Board with the same seeded board and modifier for everyone, a 60-second Blitz and a relaxing Zen mode with no game over. Marbles, toy cars, cat paws and spinning tops knock tiles over, while power-ups (slow-topple snail, ice-cube freeze, rubber bumper tiles, coin magnet) help. Coins unlock domino skins, instrument packs (marimba, music box, piano, steel drum, synth pluck, kalimba) and table themes, with 24 achievements and records for every mode. Controls are an on-screen analog stick that never hides the glove (placeable left, centre or right) with drag modes and gamepad support; runs last 30 to 90 seconds, it plays offline and in five languages (English, Spanish, German, French and Brazilian Portuguese). Technically it is built in Unity 6 with URP 3D and IL2CPP: the simulation lives in a pure C# core with no engine references, covered by .NET unit tests plus EditMode and PlayMode tests, and platform services (saves, ads, achievements, leaderboards, haptics) sit behind interfaces so the same code also builds for Windows/Steam, WebGL and the Microsoft Store. Dominoes are one procedural rounded-box mesh with a pip atlas, the notes and music come from a procedural synth, the UI is uGUI with TextMeshPro, and the UI art was generated locally with ComfyUI. Ads use Google AdMob with UMP consent: a banner on menu screens only and an interstitial after a run ends, never during play.",
+    "tags": [
+      "games",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.dominochase",
+    "images": [
+      "/devlog/assets-updates/dominochase1.jpg",
+      "/devlog/assets-updates/dominochase2.jpg",
+      "/devlog/assets-updates/dominochase3.jpg",
+      "/devlog/assets-updates/dominochase4.jpg",
+      "/devlog/assets-updates/dominochase5.jpg",
+      "/devlog/assets-updates/dominochase6.jpg",
+      "/devlog/assets-updates/dominochase7.jpg",
+      "/devlog/assets-updates/dominochase8.jpg",
+      "/devlog/assets-updates/dominochase-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 53,
     "date": "2026-12-18",
     "title": "Launched RectaFire - Shoot blocks into neon formations and snap perfect rectangles shut",
