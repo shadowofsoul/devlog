@@ -1,5 +1,28 @@
 [
   {
+    "id": 55,
+    "date": "2026-12-23",
+    "title": "Launched Volt Deflect - Ram rogue ions into the shock rim, no gun, just momentum",
+    "content": "Volt Deflect is an original neon physics arena game for Android. The player pilots a charged Probe inside a sealed reactor chamber and has no gun: the only weapon is momentum. Rogue Ions swarm the Probe, and every ion rammed into the electrified Shock Rim is discharged, while touching the rim yourself costs a shield. In the middle sits the Core, which swells with heat and eats the space you need to move; ions that break off to raid it burn in and add heat, so you have to keep them away, and hitting the Coolant Vents that pop up on the rim shrinks it again. Knocking one ion into another starts chain reactions, quick discharges push a multiplier up to x8, and corner pockets, vent hits and a full Vent Flush add bonus score. Tapping drops a Decoy that lures ions away and a Pulse blasts everything nearby outward. There are five modes: Sectors with 60 hand-tuned levels in 6 sectors and up to three stars each (octagon and hexagon chambers, pinball bumpers, a spinning saw core, twin cores, a rotating rim and the Warden mini-boss), Meltdown, an endless roguelite with a 1-of-3 perk draft between waves, a Daily challenge with one chamber and one twist for everyone, a 90-second Blitz score attack and a relaxed Zen mode. Eight ion types (Sparks, Brutes, Splitters, Leeches, Bullies, shielded Prisms, Fuses and the Warden) meet 12 perks such as Heavy Ram, Chain Shock, Vent Freeze and Splitting Decoys. Isotope Shards earned in every run unlock 6 Probe skins and 4 neon trails in the Hangar, with 20 achievements and personal records. Steering uses a hexagon touchpad that works like a laptop trackpad, with an interactive swipe tutorial, or a floating stick, plus a left-handed option and gamepad support; it plays fully offline in five languages (English, Spanish, German, French and Brazilian Portuguese). Technically it is built in Unity 6 with URP and IL2CPP: the deterministic simulation (own fixed-step circle physics, seeded RNG, wave and level generation and a bot that validates every campaign level) lives in a pure C# core with no engine references, covered by .NET unit tests plus EditMode and PlayMode tests, and platform services (saves, ads, achievements, leaderboards, haptics) sit behind interfaces so the same code also builds for Windows/Steam, WebGL and the Microsoft Store. The neon look uses a single custom unlit shader, sound effects and music come from a procedural synth and sequencer whose tempo rises with the heat, the UI is uGUI with TextMeshPro, and the UI art and store art were generated locally with ComfyUI. Ads use Google AdMob with UMP consent: a banner on menu screens only and an occasional interstitial when leaving the result of a finished run, during which the game is paused; never during play.",
+    "tags": [
+      "games",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.voltdeflect",
+    "images": [
+      "/devlog/assets-updates/voltdeflect1.jpg",
+      "/devlog/assets-updates/voltdeflect2.jpg",
+      "/devlog/assets-updates/voltdeflect3.jpg",
+      "/devlog/assets-updates/voltdeflect4.jpg",
+      "/devlog/assets-updates/voltdeflect5.jpg",
+      "/devlog/assets-updates/voltdeflect6.jpg",
+      "/devlog/assets-updates/voltdeflect7.jpg",
+      "/devlog/assets-updates/voltdeflect8.jpg",
+      "/devlog/assets-updates/voltdeflect-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 54,
     "date": "2026-12-20",
     "title": "Launched Domino Chase - Lay a domino trail and outrun the toppling wave",
