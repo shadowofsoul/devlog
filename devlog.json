@@ -1,5 +1,28 @@
 [
   {
+    "id": 56,
+    "date": "2026-12-26",
+    "title": "Launched Tap Trigger: Micro Range - One thumb, one tap, more than 60 micro games",
+    "content": "Tap Trigger: Micro Range is an original funfair shooting gallery for Android made of more than 60 micro games, all played with one thumb and one tap. The player holds a toy cork gun, reads a short rule card, taps the right targets and moves on to the next surprise: smash bottles, pop balloons, catch the bandit without hitting the bystanders, cut a rope, stack crates with a crane, grab prizes with a claw and drop them in the right place, crack a safe, add up numbers, find the odd one out, repeat a duck song, make a corgi jump over obstacles or keep ants away from the cake. It is not only a race against the clock: a game can also be about a limited number of shots, a streak, few mistakes or not letting targets escape, while hurdles such as clouds, boards, ice, paint, bombs, darkness and rough seas get in the way, and the rules of each game grow as you progress. Island Tour has 60 levels on 6 islands (Sunny Pier, Dusty West, Spooky Manor, Pirate Cove, Autumn Dojo and Star Arcade) with up to three stars each and a boss with a moving weak spot at the end of every island. Around it there are a Challenge Board with 12 themed challenges, the endless Gallery Run with a 1-of-3 perk ticket after every set, a Daily Gauntlet with the same 12 games for everyone, Brain Alley with puzzles and memory games without a clock, Last Cork with one magazine for the whole run, Obstacle Fair, a 60-second Blitz, Practice, and a Party mode for 2 to 4 players passing one device. Prize tickets unlock mascots and shot marks (looks only), with 28 achievements and local records. There are symbols on colours, reduced motion and vibration settings, keyboard and gamepad support, no blood, and five languages (English, Spanish, German, French and Portuguese). Technically it is built in Unity 6 with URP and IL2CPP: all rules, micro games, levels and sessions live in a pure C# core with no engine references, its own seeded random generator and bots that play the games in the tests, covered by .NET unit tests plus EditMode and PlayMode tests. Platform services (saves, ads, achievements, leaderboards, haptics) sit behind interfaces so the same code also targets Windows, Steam, Linux, WebGL and the Microsoft Store. The UI is uGUI with TextMeshPro and the game art was generated locally with ComfyUI. Ads use Google AdMob with UMP consent: a banner on menu screens only and an occasional interstitial on the results screen, at least two minutes apart, during which the game is paused and muted; never during play.",
+    "tags": [
+      "games",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.taptrigger",
+    "images": [
+      "/devlog/assets-updates/taptrigger1.jpg",
+      "/devlog/assets-updates/taptrigger2.jpg",
+      "/devlog/assets-updates/taptrigger3.jpg",
+      "/devlog/assets-updates/taptrigger4.jpg",
+      "/devlog/assets-updates/taptrigger5.jpg",
+      "/devlog/assets-updates/taptrigger6.jpg",
+      "/devlog/assets-updates/taptrigger7.jpg",
+      "/devlog/assets-updates/taptrigger8.jpg",
+      "/devlog/assets-updates/taptrigger-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 55,
     "date": "2026-12-23",
     "title": "Launched Volt Deflect - Ram rogue ions into the shock rim, no gun, just momentum",
