@@ -1,5 +1,28 @@
 [
   {
+    "id": 57,
+    "date": "2026-12-27",
+    "title": "Launched Frostkick - Freeze monsters, kick the ice cubes, build your own bridges",
+    "content": "Frostkick is an original ice cube puzzle adventure for Android built on one simple idea: freeze it, kick it, cross it. Nocturn the wizard has stolen the dreams of Snowbell Village and Pip sets out to bring them back. The player breathes frost on a monster to turn it into an ice cube and kicks it: the cube slides until something stops it, bowls over other monsters, or drops into the sea and becomes a bridge. A snowman can be put up to stop a cube exactly where it is needed, undo is free and hints show the next step. The story has 100 puzzle boards in 5 worlds (meadow, harbor, crystal caves, hot springs and the wizard's keep) with up to three stars each, 5 bosses and little story scenes, while springs, currents, cracked floors, vents, gates and portals join one by one. Around it there are seven more modes: Ice Bowling with ten frames against marching slimes, the endless Blizzard Rush on a melting floe, a Daily Trio with the same three boards for everyone, Perfect Kick with 60 puzzles and counted kicks, Board Race against the clock, Balloon Break, and Duo for two heroes on one screen. Snowflakes restore 13 houses of a living village where the villagers stroll, meet and chat with emoji bubbles, and there are 8 heroes, 6 ice colors and 30 achievements. It can be played offline, upright or sideways, with swipes, a direction pad (left-handed layout included) or a gamepad, has a Cozy mode where monsters cannot hurt you, and comes in five languages (English, Spanish, German, French and Portuguese). Technically it is built in Unity 6 with URP and IL2CPP: the rules live in a pure C# core with no engine references, a deterministic simulation at 20 fixed ticks per second that can be cloned for undo. A solver and a board generator work on that same simulation, so every board ships with a solution that was replayed in it, and a bot plays all 100 story boards and every mode in the real game as part of the PlayMode tests, next to .NET unit tests and EditMode tests. Platform services (saves, ads, achievements, leaderboards) sit behind interfaces so the same code can also target Windows, Steam, WebGL, the Microsoft Store and Xbox. The UI is uGUI with TextMeshPro, the 2D art was generated locally with ComfyUI and the village and board pieces were made with scripted Blender. Ads use Google AdMob with UMP consent: a banner on menu screens only and an occasional interstitial after a finished run, at least two minutes apart, during which the game is paused and muted; never during play.",
+    "tags": [
+      "games",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.frostkick",
+    "images": [
+      "/devlog/assets-updates/frostkick1.jpg",
+      "/devlog/assets-updates/frostkick2.jpg",
+      "/devlog/assets-updates/frostkick3.jpg",
+      "/devlog/assets-updates/frostkick4.jpg",
+      "/devlog/assets-updates/frostkick5.jpg",
+      "/devlog/assets-updates/frostkick6.jpg",
+      "/devlog/assets-updates/frostkick7.jpg",
+      "/devlog/assets-updates/frostkick8.jpg",
+      "/devlog/assets-updates/frostkick-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 56,
     "date": "2026-12-26",
     "title": "Launched Tap Trigger: Micro Range - One thumb, one tap, more than 60 micro games",
