@@ -1,5 +1,28 @@
 [
   {
+    "id": 58,
+    "date": "2026-12-28",
+    "title": "Launched SpinPost - Turn the whole town and let gravity deliver the mail",
+    "content": "SpinPost is an original gravity puzzle adventure for Android with one twist: you do not steer the courier, you turn the town. Overnight every town came loose from the ground, and little courier Momo rolls and tumbles to wherever \"down\" is, so the player rotates the houses, streets and rooftops until every letter reaches its mailbox. A tap is a quick smash that breaks crates, chases off crows and catches the letter thief. The story has 100 routes in 5 floating worlds (Lantern Hill, Gull Harbor, Night Market, Snow Peaks and Cloud City) with jelly walls, sea wind, pneumatic tubes, slippery ice, windmills and low gravity, plus five thief hunts. Around it there are seven more modes: Daily Round with the same three towns for everyone, Express Rush, The Long Fall down a tower chased by a storm, Rival Race against Kaito, Handle With Care with 60 fragile loads, Thief Hunt, and Quiet Sunday with no danger and no clock. Stamps improve six pieces of gear, and there are 8 couriers, 6 trails and 30 achievements. It can be played offline, upright or sideways, with a turn wheel, dragging, on-screen buttons, tilt, a keyboard or a gamepad, and has an adjustable turning sensitivity, a left-handed layout, a steady picture option for anyone bothered by spinning screens and a Cozy mode where nothing can hurt you. It comes in five languages (English, Spanish, German, French and Portuguese). Technically it is a Unity 6 game with the Universal Render Pipeline. The rules are plain C# without any engine types: a deterministic simulation with its own circle physics at 60 fixed ticks per second. The town never moves in world space: gravity turns and the camera rolls with it. The routes come from a custom level generator, and a bot finished every one of them in the real simulation. Ads, storage, achievements and leaderboards sit behind platform interfaces so the same code can later go to other stores.",
+    "tags": [
+      "games",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.spinpost",
+    "images": [
+      "/devlog/assets-updates/spinpost1.jpg",
+      "/devlog/assets-updates/spinpost2.jpg",
+      "/devlog/assets-updates/spinpost3.jpg",
+      "/devlog/assets-updates/spinpost4.jpg",
+      "/devlog/assets-updates/spinpost5.jpg",
+      "/devlog/assets-updates/spinpost6.jpg",
+      "/devlog/assets-updates/spinpost7.jpg",
+      "/devlog/assets-updates/spinpost8.jpg",
+      "/devlog/assets-updates/spinpost-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 57,
     "date": "2026-12-27",
     "title": "Launched Frostkick - Freeze monsters, kick the ice cubes, build your own bridges",
