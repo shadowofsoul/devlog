@@ -1,5 +1,28 @@
 [
   {
+    "id": 60,
+    "date": "2026-12-30",
+    "title": "Launched SkyChain: Fireworks Chain Game - Draw a line, light up the whole sky",
+    "content": "SkyChain is an original fireworks game for Android about chain reactions, played with one thumb. Coloured flares rise over the skyline of a festival city; the player drags a line across three or more flares of one colour and lets go. They burst, every blast lights the flares of its colour nearby, those light the next ones, and one short line becomes a chain that fills the sky. A new line drawn while the last sparks still glow keeps the combo going, and a rainbow star lets a line continue in another colour. Missed flares and smoke darken the sky, chains brighten it again, and a full fever meter makes every colour fit every other for a few seconds. The Skyline Tour has 100 shows in 10 cities. Each city adds one idea, such as twin shells, splitting shells, wind, clouds or colour changers, and ends with a giant shell that only opens to chains of its current colour. Around it there are six more ways to play: Still Sky with 60 puzzles where everything has to be lit with just a few sparks, Daily Sky with the same show for everyone, Endless Night, 90 Seconds, the Grand Finale with one minute of fever, and Quiet Night with no clock and no losing. The Theatre keeps the longest chain and replays its best 15 seconds. Tickets from the shows pay for eight workshop upgrades with five levels each and for nine burst shapes, among them rings, palms, hearts and butterflies, one per flare colour. There are 300 stars, 30 achievements and local top lists. It works offline, in portrait or landscape, every colour also has its own shape, colour dots and reduced motion can be switched on, and it comes in five languages (English, Spanish, German, French and Portuguese). Technically it is a Unity 6 game with the Universal Render Pipeline. The rules are plain C# without any engine types and run as a deterministic simulation at 60 fixed ticks per second. That is why a replay is not a video: it stores only the setup of the show and the compressed finger input, and the same input gives the same fireworks again. A tool of its own, ShowForge, lets bots play the shows to tune goals and star scores, and makes the puzzles, which come with a solver and a hint button. Sparks, glows and lines are soft textured quads batched into a few meshes with one draw call each, and every burst also lights the skyline and the water through custom shaders. The UI is uGUI with TextMeshPro built in code, and the flares, icons and skylines were generated locally with ComfyUI. Ads, storage, achievements and leaderboards sit behind platform interfaces, so the same project also builds for other platforms, and the rules are covered by .NET tests next to EditMode and PlayMode tests in Unity.",
+    "tags": [
+      "games",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.skychain",
+    "images": [
+      "/devlog/assets-updates/skychain1.jpg",
+      "/devlog/assets-updates/skychain2.jpg",
+      "/devlog/assets-updates/skychain3.jpg",
+      "/devlog/assets-updates/skychain4.jpg",
+      "/devlog/assets-updates/skychain5.jpg",
+      "/devlog/assets-updates/skychain6.jpg",
+      "/devlog/assets-updates/skychain7.jpg",
+      "/devlog/assets-updates/skychain8.jpg",
+      "/devlog/assets-updates/skychain-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 59,
     "date": "2026-12-30",
     "title": "Launched CubePeel: Laser Cut Puzzle - Cut the armor, reach the core",
