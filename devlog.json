@@ -1,5 +1,28 @@
 [
   {
+    "id": 59,
+    "date": "2026-12-30",
+    "title": "Launched CubePeel: Laser Cut Puzzle - Cut the armor, reach the core",
+    "content": "CubePeel is an original 3D laser cutting puzzle for Android with the pace of an arcade game: one laser, one armored shape and one glowing core inside. The player swipes to send a cutter along the glowing rails, slices straight across the armor plates and closes the line on another rail; the smaller side breaks off, falls into space and the light of the core shines through. Every finished cut becomes a new rail. Small slices are safe and one huge cut scores more, but the open line is fragile: a drone that touches it costs a heart, while a cut that ends on an edge and carries straight on into the next face makes the chain grow. It is not only a cube: there are 44 bodies in 8 families, from boxes, pyramids and prisms to gems, spheres, a ring and spiky star solids, and the camera travels with the laser around every corner. Journey has 80 bodies in 8 sectors, from the Box Yard to the Star Forge, with up to three stars each, goals that change (peel the armor, collect gems, trap drones, build chains or finish with a limited number of cuts) and a giant Warden at the end of every sector. Around it there are seven more modes: Daily Three with the same three shapes for everyone, the endless Deep Dive where every body has more faces, Core Rush (the only mode with a clock, where every peeled plate adds time), Precision with 40 exams and counted cuts, Drone Hunt on tiny islands of armor, Warden Run with the eight Wardens in a row, and Zen Gallery with no damage and no clock. The enemies are drones, fast rovers, homers that chase the open cut, splitters, sparks that run on the rails and menders that put plates back, next to mines, steel plates, gravity wells, hot rails and meteors. Shards from every run improve four upgrades (Shielded Trail, Warp Dash, Speed Surge and Gem Magnet), and there are four cores, six laser colors, 31 achievements and local top lists. It can be played offline with one thumb, upright or sideways, on phone and tablet, with swipe and glide, hold to move or a gamepad, has a Cozy mode where a hit only undoes the cut, a left-handed layout and reduced motion, and comes in five languages (English, Spanish, German, French and Portuguese). Technically it is a Unity 6 game with the Universal Render Pipeline. The rules are plain C# without any engine types: every solid is a list of faces that is split into quad cells, so all rules work on one graph of vertices, edges and cells whatever the shape is, in a deterministic simulation at 30 fixed ticks per second. Levels are generated from a seed per level number, so there are no level files. A bot plays bodies of every sector, every boss and every mode in the real game as part of the PlayMode tests, next to .NET tests of the core and EditMode tests. The armor, core, laser and space shaders are custom, with their own light and no shadow maps, HDR or depth texture, so the picture is the same on every platform, and the flying plates are moved in the vertex shader. The UI is uGUI with TextMeshPro built in code, the icons and nebulas were generated locally with ComfyUI and the models were made with scripted Blender. Ads, storage, achievements and leaderboards sit behind platform interfaces so the same code can later go to other stores. Ads use Google AdMob with UMP consent: a banner on menu screens only and an interstitial on the results screen only, at least two minutes apart; never during play, no rewarded ads and no in-app purchases.",
+    "tags": [
+      "games",
+      "launch"
+    ],
+    "link": "https://play.google.com/store/apps/details?id=com.ipsilondev.cubepeel",
+    "images": [
+      "/devlog/assets-updates/cubepeel1.jpg",
+      "/devlog/assets-updates/cubepeel2.jpg",
+      "/devlog/assets-updates/cubepeel3.jpg",
+      "/devlog/assets-updates/cubepeel4.jpg",
+      "/devlog/assets-updates/cubepeel5.jpg",
+      "/devlog/assets-updates/cubepeel6.jpg",
+      "/devlog/assets-updates/cubepeel7.jpg",
+      "/devlog/assets-updates/cubepeel8.jpg",
+      "/devlog/assets-updates/cubepeel-icon.jpg"
+    ],
+    "commits": 1
+  },
+  {
     "id": 58,
     "date": "2026-12-28",
     "title": "Launched SpinPost - Turn the whole town and let gravity deliver the mail",
